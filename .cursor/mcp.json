@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "steam-market": {
+      "command": "python",
+      "args": ["server.py"]
+    }
+  }
+}
